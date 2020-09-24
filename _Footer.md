@@ -1,0 +1,1 @@
+Join the [ArcanePlugins Discord Server](https://discord.io/arcaneplugins) if you want to have a chat or ask for assistance :)
